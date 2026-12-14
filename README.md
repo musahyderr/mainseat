@@ -194,3 +194,7 @@ with a benchmark run and record its method in `docs/BENCHMARK.md`.
 
 MIT licence. Mainseat includes skills and agents from other open-source projects under their
 original licences; see [third_party/skills](third_party/skills/) for credits and every local change.
+
+## Built with Claude Code
+
+Mainseat is built by one developer working with [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, for planning, code, tests and docs. Commits made together with Claude credit it as a co-author.
